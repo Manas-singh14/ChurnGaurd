@@ -2,7 +2,7 @@ import streamlit as st
 import requests
 import pandas as pd
 
-API_URL = "http://localhost:8000/predict"  # change to deployed URL later
+API_URL = "https://churn-api-yxba.onrender.com"  # change to deployed URL later
 
 st.set_page_config(page_title="Customer Churn Predictor", layout="centered")
 st.title("📉 Customer Churn Risk Predictor")
