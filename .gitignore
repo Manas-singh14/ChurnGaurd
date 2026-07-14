@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Data (optional — see note below)
+data/processed_churn.csv
+
+# OS/Editor
+.DS_Store
+.vscode/
+
+# Environment variables
+.env
